@@ -1,0 +1,9 @@
+[Unit]
+Description=Update Cloudflare DNS with ppp0 IPv6 Address
+After=network.target
+
+[Service]
+ExecStart=/bin/bash /opt/ddns/ddns.sh
+Restart=on-failure
+User=root
+Group=root

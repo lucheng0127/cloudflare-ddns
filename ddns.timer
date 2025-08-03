@@ -1,0 +1,10 @@
+[Unit]
+Description=Run ddns service every 10 minutes
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=10min
+Unit=ddns.service
+
+[Install]
+WantedBy=timers.target
